@@ -67,4 +67,4 @@ The generators add random noise to the harmonic source, so repeated runs differ 
 
 ## License
 
-Code: [Apache-2.0](LICENSE). Model weights: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Code: **[Apache-2.0 + No Claude Exclusion](LICENSE)** (`LicenseRef-Apache-2.0-No-Claude`; excludes Anthropic, Claude, and Claude Code). Model weights: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (subject to the No Claude Exclusion addendum in `LICENSE`).
